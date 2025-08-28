@@ -1,0 +1,16 @@
+import random
+
+# Randomly generate a list of 10 numbers
+numbers = [random.randint(1, 100) for _ in range(10)]
+
+# Shuffle the list of numbers
+random.shuffle(numbers)
+
+# Print the shuffled list
+print(numbers)
+
+# Randomly select an index in the list
+index = random.randint(0, len(numbers) - 1)
+
+# Print the number at the randomly selected index
+print(f"Number at index {index}: {numbers[index]}")
